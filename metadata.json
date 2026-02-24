@@ -1,0 +1,7 @@
+{
+  "name": "Smart Facebook Engagement Exchange",
+  "description": "A sophisticated system for exchanging Facebook engagement with link rotation, cooldowns, and AI-powered comment diversity.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
